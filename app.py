@@ -218,8 +218,8 @@ if "messages" not in st.session_state:
 # ── Header ───────────────────────────────────────────────
 st.markdown("""
 <div class="app-header">
-    <h1>Chat with your <em>PDF</em></h1>
-    <p>Local LLMs · no data leaves your machine</p>
+    <h1><em>Quill</em></h1>
+    <p>Chat with any PDF · local LLMs · no data leaves your machine</p>
 </div>
 """, unsafe_allow_html=True)
 
