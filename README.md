@@ -1,4 +1,4 @@
-# DocChat — Chat with your PDF
+# Quill — Chat with your PDF
 
 Upload any PDF and have a conversation with it. Answers are grounded in the document with page-level source citations. Runs fully locally — no API keys, no data leaving your machine.
 
